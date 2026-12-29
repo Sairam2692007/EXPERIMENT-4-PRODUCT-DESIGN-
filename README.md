@@ -2,39 +2,37 @@
 
 AIM : TO DESIGN THE GIVEN PRODUCT IN 3D ENVIRONMENT
 
+CIRCUIT DIAGRAM:
 
-PROCEDURE: 
+<img width="1037" height="562" alt="image" src="https://github.com/user-attachments/assets/176e7be3-48b4-44f6-aa2a-c4c2f1c9efb9" /> <br>
+
+PROCEDURE:
 
 Open CATIA 3DEXPERIENCE and select the Part Design application.
 
-Create a new 3D part and select the XY plane.
+Create a new part and select the XY plane to start the sketch.
 
-Open Sketcher and draw the main rectangular base profile using the dimensions given in the drawing.
+Draw two concentric circles with the required dimensions as shown in the drawing.
 
-Use the Pad command to give the required thickness of 10 mm.
+Use the Pad command to create the main cylindrical body with the required height of 95 mm.
 
-Create another sketch on the top face and draw the main body profile according to the given dimensions.
+Select the top face and create a sketch for the upper circular portion.
 
-Use the Pad command to create the raised body portion with the required height and length.
+Use the Pad command to create the raised cylindrical portion with a height of 19 mm.
 
-Apply the required angular shape using the Chamfer command and create the inclined surface as shown in the drawing.
+Draw the inner circular profile and use the Pocket command to create the central hole.
 
-Select the mounting portion and create a circular sketch of diameter 25 mm.
+Create the required internal and external circular profiles according to the given dimensions.
 
-Use the Pocket command to create the hole through the mounting portion.
+Use the Pocket command to create the front and side openings in the cylindrical body.
 
-Create sketches for the three connecting terminals using the given dimensions.
+Create the curved bottom opening using the required sketch profile and Pocket command.
 
-Use the Pad command to create the three terminals with 6 mm width.
+Apply the required fillets of R3.5 mm, R5.5 mm and R7.0 mm at the specified edges.
 
-Create the required bends in the terminals using suitable sketches and Pad features.
+Check the dimensions, including the 75 mm opening width and other given measurements.
 
-Apply the required fillets of R4 and R1 wherever specified in the drawing.
-
-Check all the dimensions and make the necessary modifications.
-
-Save the completed 3D model.
-
+Apply the necessary finishing operations and save the completed 3D model.
 OUTPUT:
 
 <img width="1600" height="852" alt="image" src="https://github.com/user-attachments/assets/ee5ad27c-49a8-4e23-9237-bf33ab60c7a1" />
