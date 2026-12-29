@@ -2,8 +2,44 @@
 
 AIM : TO DESIGN THE GIVEN PRODUCT IN 3D ENVIRONMENT
 
-CIRCUIT DIAGRAM
 
-PROCEDURE 
+PROCEDURE: 
 
-RESULT 
+Open CATIA 3DEXPERIENCE and select the Part Design application.
+
+Create a new 3D part and select the XY plane.
+
+Open Sketcher and draw the main rectangular base profile using the dimensions given in the drawing.
+
+Use the Pad command to give the required thickness of 10 mm.
+
+Create another sketch on the top face and draw the main body profile according to the given dimensions.
+
+Use the Pad command to create the raised body portion with the required height and length.
+
+Apply the required angular shape using the Chamfer command and create the inclined surface as shown in the drawing.
+
+Select the mounting portion and create a circular sketch of diameter 25 mm.
+
+Use the Pocket command to create the hole through the mounting portion.
+
+Create sketches for the three connecting terminals using the given dimensions.
+
+Use the Pad command to create the three terminals with 6 mm width.
+
+Create the required bends in the terminals using suitable sketches and Pad features.
+
+Apply the required fillets of R4 and R1 wherever specified in the drawing.
+
+Check all the dimensions and make the necessary modifications.
+
+Save the completed 3D model.
+
+OUTPUT:
+
+<img width="1600" height="852" alt="image" src="https://github.com/user-attachments/assets/ee5ad27c-49a8-4e23-9237-bf33ab60c7a1" />
+
+
+RESULT: 
+
+Thus, the given component was successfully modelled in CATIA 3DEXPERIENCE using Sketcher, Pad, Pocket, Chamfer and Fillet commands according to the given engineering drawing.
